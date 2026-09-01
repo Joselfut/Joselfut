@@ -1,8 +1,46 @@
-- 👋 Hi, I’m @Joselfut
-- 👀 I’m interested in Tech and finance so i love the FinTech world, i love software development,big data and cybersecurity, i am currently studying Software Engeniering
-- 🌱 I’m currently learning software development and web development.
-- 💞️ I’m looking to collaborate on all types of projects no matter if i like it or not because in this period of my life all that i need is get experience.
-- 📫 How to reach me? you can write to my email joselfut@gmail.com you can also write to my Facebook or Instagram account @joselfut.
+ Hi, I’m @Josefut
+
+# About me
+I’m a technology enthusiast with a strong interest in FinTech, software development, cybersecurity, and data-driven solutions. I am currently studying Software Engineering and expanding my skills in software development and web development.
+
+I enjoy learning by building, solving problems, and working on projects that help me grow technically and professionally.
+
+ Skills
+- IT Support
+- Technical troubleshooting
+- Hardware and software support
+- C#
+- .NET
+- Git and GitHub
+- HTML, CSS, JavaScript
+- SQL
+- Software engineering fundamentals
+- Cybersecurity awareness
+
+ Certifications
+- CompTIA A+
+- Google IT Support Professional Certificate
+- Microsoft Full-Stack Foundations
+
+ Professional focus
+I’m building my career at the intersection of technology and problem-solving. My goal is to keep growing in software development while combining technical support experience with modern programming skills.
+
+I’m especially interested in roles related to:
+- IT Support
+- Technical Support
+- Help Desk
+- Junior Software Development
+- Full-Stack Development
+- Cybersecurity and IT operations
+
+ Open to work
+I’m actively looking for opportunities where I can learn, contribute, and grow in technology.
+
+ Contact
+- Email: josefut@gmail.com
+- Facebook: @josefut
+- Instagram: @josefut
+- LinkedIn: Jose Luis Fuertes Batista
 
 <!---
 Joselfut/Joselfut is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
