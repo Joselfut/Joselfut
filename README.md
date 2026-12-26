@@ -1,4 +1,4 @@
- Hi, I’m @Josefut
+ Hi, I’m @Joselfut
 
 # About me
 I’m a technology enthusiast with a strong interest in FinTech, software development, cybersecurity, and data-driven solutions. I am currently studying Software Engineering and expanding my skills in software development and web development.
@@ -37,9 +37,9 @@ I’m especially interested in roles related to:
 I’m actively looking for opportunities where I can learn, contribute, and grow in technology.
 
  Contact
-- Email: josefut@gmail.com
-- Facebook: @josefut
-- Instagram: @josefut
+- Email: joselfut@gmail.com
+- Facebook: @joselfut
+- Instagram: @joselfut
 - LinkedIn: Jose Luis Fuertes Batista
 
 <!---
