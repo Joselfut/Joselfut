@@ -38,8 +38,8 @@ I’m actively looking for opportunities where I can learn, contribute, and grow
 
  Contact
 - Email: joselfut@gmail.com
-- Facebook: @josefut
-- Instagram: @josefut
+- Facebook: @joselfut
+- Instagram: @joselfut
 - LinkedIn: Jose Luis Fuertes Batista
 
 <!---
